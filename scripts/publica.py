@@ -123,7 +123,7 @@ def main():
     assert len(rec['chapters']) == len(scenes)
     v = dict(file=full, srt=full.with_suffix('.srt'), name=f'{ID}-completo-16x9',
              chapters=[(int(c['time']), scenes[c['scene'] - 1]['title']) for c in rec['chapters']])
-    gancho = V2 / f'final/{ID}-pt-gancho.json'  # 08/10/2026: versêo com abertura de gancho (output/gestor-de-agentes/gancho/)
+    gancho = V2 / f'final/{ID}-pt-gancho.json'  # 08/10/2026: versêo com abertura de gancho (output/arckhe-gestor-de-agentes/gancho/)
     if gancho.exists():
         gk = json.loads(gancho.read_text())
         assert Path(gk['file']).stat().st_size == gk['bytes'] and gk['decode_errors'] == '' and len(gk['chapters']) == len(scenes)
