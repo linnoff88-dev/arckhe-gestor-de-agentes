@@ -28,7 +28,7 @@ META = {
         lead='Em 2025, um engenheiro da OpenAI tinha oito vezes mais chance de ir para a Anthropic do que o contrário. '
              'O vídeo mostra o que a Anthropic faz com as pessoas e com a própria IA — a constituiçêo do Claude — e o que isso '
              'ensina sobre gerir pessoas, processos e agentes em 2027, com a constituiçêo do seu agente e o ciclo que o melhora.',
-        curso=('https://linnoff88-dev.github.io/ 'Empresas de 2027 v6.2 (curso, 9 aulas)')),
+        curso=('https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/ 'Empresas de 2027 v6.2 (curso, 9 aulas)')),
     'consultoria-ia-na-pratica': dict(
         h1='Consultoria de IA na prática: <b>como atuar em 2027 como consultor e mentor.</b>',
         title='Consultoria de IA na prática',
@@ -67,7 +67,7 @@ META = {
              'cérebro na nuvem ou local, a memória, as ferramentas e o cofre de segurança, como os contratos deixam trocar cada '
              'peça e como a mercearia de frameworks vira um documento que o Claude Code constrói. No próximo vídeo: configurar '
              'os arquivos e instalar o seu, passo a passo.',
-        curso=('https://linnoff88-dev.github.io/ 'projeto INTELECTO (mercearia, como construir e funcionalidades)')),
+        curso=('https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/ 'projeto INTELECTO (mercearia, como construir e funcionalidades)')),
     'execucao-longa-pratica': dict(
         h1='Seu agente trabalhando horas ou dias: <b>de forma segura.</b>',
         title='Execuçêo Longa na prática',
@@ -83,7 +83,7 @@ META = {
              'INTELECTO e exportar o briefing, abrir o Claude Code ou o Codex na pasta e pedir para construir, ver os arquivos '
              'que nascem e os quatro arquivos de identidade, provar com os testes e uma conversa no terminal, e os próximos '
              'passos: Telegram, WhatsApp e uma VPS com Docker para ficar 24 horas no ar.',
-        curso=('https://linnoff88-dev.github.io/ 'projeto INTELECTO (mercearia, plano, guia e curso)')),
+        curso=('https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/ 'projeto INTELECTO (mercearia, plano, guia e curso)')),
     'ARCKHÉseo-pratica': dict(
         h1='Seu site em destaque: <b>no Google, no Bing e nas IAs, sem ferramenta paga.</b>',
         title='ARCKHÉSEO na prática',
@@ -101,7 +101,7 @@ REPO = Path.home() / f'projetos/{ID}'
 GH = f'linnoff88-dev/{ID}'
 TAG = 'video-v2.0.0'
 BASE = f'https://github.com/{GH}/releases/download/{TAG}/'
-PAGES = f'https://linnoff88-dev.github.io/
+PAGES = f'https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/
 V2 = OUT / 'v2'
 
 
@@ -142,7 +142,7 @@ def main():
         notes = stage / 'RELEASE.md'
         notes.write_text(f'{M["title"]} — vídeo com avatar e voz do Nei, animações sincronizadas à fala e legendas.\n\n'
                          f'Assistir: {PAGES}videos/\n\n'
-                         'Produçêo: https://linnoff88-dev.github.io/ (Explicavideos v2)\n\n'
+                         'Produçêo: https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/ (Explicavideos v2)\n\n'
                          f'- Completo: {d}')
         sh('gh', 'release', 'create', TAG, '--repo', GH, '--draft', '--title', f'{M["title"]} (vídeo v2)', '--notes-file', str(notes))
     have = {a['name']: a['size'] for a in json.loads(sh('gh', 'release', 'view', TAG, '--repo', GH, '--json', 'assets'))['assets']}
@@ -168,7 +168,7 @@ summary{{cursor:pointer;color:#FFC300;margin-top:8px}}button{{display:block;back
 <video controls preload="metadata" playsinline><source src="{BASE}{v["name"]}.mp4" type="video/mp4"><track default kind="subtitles" src="completo.vtt" srclang="pt" label="Português"></video>
 <p><a href="{BASE}{v["name"]}.mp4">Baixar MP4</a> · <a href="{BASE}{v["name"]}.srt">Baixar legendas</a></p>
 <details open><summary>Capítulos</summary>{caps}</details></section>
-<footer>Produzido com o <a href="https://linnoff88-dev.github.io/ v2</a>. {curso}Para começar: <a href="https://linnoff88-dev.github.io/ · <a href="https://linnoff88-dev.github.io/ de Agentes — os 7 princípios</a> · <a href="https://eventos.ARCKHÉ.pro/gestao-ia/">Gestêo de IA e Agentes</a>. Conteúdo aberto e gratuito do <a href="https://ARCKHÉ AI">ARCKHÉ AI</a>.</footer></main>
+<footer>Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/ v2</a>. {curso}Para começar: <a href="https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/ · <a href="https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/ de Agentes — os 7 princípios</a> · <a href="https://eventos.ARCKHÉ.pro/gestao-ia/">Gestêo de IA e Agentes</a>. Conteúdo aberto e gratuito do <a href="https://ARCKHÉ AI">ARCKHÉ AI</a>.</footer></main>
 <script>document.querySelectorAll('[data-time]').forEach(b=>b.addEventListener('click',()=>{{const v=b.closest('.card').querySelector('video');v.currentTime=Number(b.dataset.time);v.play();}}));</script></body></html>
 '''
     (folder / 'index.html').write_text(page)

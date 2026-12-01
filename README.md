@@ -1,23 +1,12 @@
-# O fim de uma fase da automaêÂ§êÂ£o: do têÂ©cnico ao gestor de agentes
+[![arckhe-gestor-de-agentes — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# O fim de uma fase da automação: do técnico ao gestor de agentes
 
+Vídeo explicativo com avatar e voz do Nei Maldaner (ARCKHÉ AI), produzido com o [Explicavideos v2](https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/guia/).
 
-VêÂ­deo explicativo com avatar e voz do Nei Maldaner (ARCKHê AI), produzido com o [Explicavideos v2](https://linnoff88-dev.github.io/
-
-**Assistir:** https://linnoff88-dev.github.io/
+**Assistir:** https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/videos/
 
 - `roteiro/pt.json`: fala e cenas
-- `scripts/publica.py`: publica o vêÂ­deo (release + player) ê¢â¬â serve tambêÂ©m para `gerente-de-agentes` e `consultor-ia-2027`
+- `scripts/publica.py`: publica o vídeo (release + player) — serve também para `gerente-de-agentes` e `consultor-ia-2027`
 
-ConteêÂºdo aberto e gratuito. Para comeêÂ§ar: [OSWork](https://linnoff88-dev.github.io/ êÂ· [GestêÂ£o de Agentes ê¢â¬â os 7 princêÂ­pios](https://linnoff88-dev.github.io/ êÂ· [GestêÂ£o de IA e Agentes](https://eventos.ARCKHê.pro/gestao-ia/).
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+Conteúdo aberto e gratuito. Para começar: [OSWork](https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/oswork/) · [Gestão de Agentes — os 7 princípios](https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/curso-7pa/) · [Gestão de IA e Agentes](https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/gestao-ia/).
