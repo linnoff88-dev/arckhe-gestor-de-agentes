@@ -35,7 +35,7 @@ META = {
         lead='O seu próximo cliente nêo vai pedir um agente: vai perguntar por onde começar. O vídeo mostra o que é (e o que nêo é) '
              'consultoria de IA, os dois chapéus de consultor e mentor, uma consultoria em cinco passos com um exemplo de clínica, '
              'como se preparar a partir de agora e os três erros que derrubam.',
-        curso=('https://eventos.ARCKHÉ.pro/consultoria-ia/', 'área Consultoria de IA (cursos, kits e vídeos)')),
+        curso=('https://eventos.ARCKHÉ AI/consultoria-ia/', 'área Consultoria de IA (cursos, kits e vídeos)')),
     'consultoria-ia-caminhos': dict(
         h1='Consultoria de IA: <b>24 cursos e 10 kits, e como usar no trabalho e no cliente.</b>',
         title='Consultoria de IA: cursos e kits',
@@ -43,14 +43,14 @@ META = {
              'de cursos da área Consultoria de IA (tornar-se consultor, vender, entregar e auditar), onde aplicar cada um, o que sêo os '
              'kits abertos e como usá-los no seu negócio, no cliente e dentro da empresa, e termina com o primeiro entregável: '
              'um diagnóstico de uma página.',
-        curso=('https://eventos.ARCKHÉ.pro/consultoria-ia/', 'área Consultoria de IA (cursos, kits e vídeos)')),
+        curso=('https://eventos.ARCKHÉ AI/consultoria-ia/', 'área Consultoria de IA (cursos, kits e vídeos)')),
     'oswork-terminal': dict(
         h1='O gestor que domina o terminal: <b>OSWork na prática, comando por comando.</b>',
         title='OSWork: o terminal na prática',
         lead='Os agentes de IA trabalham no terminal, e quem nêo sabe abrir um nêo consegue nem ver o que o agente fez. O vídeo faz '
              'os 17 passos do OSWork copiando e colando: terminal e pastas no Windows, o Claude Code ou o Codex dentro da pasta do '
              'projeto, Git e chave SSH, o site publicado no GitHub Pages e o mesmo projeto rodando numa VPS.',
-        curso=('https://eventos.ARCKHÉ.pro/oswork/#comece', 'página OSWork com a cola de comandos')),
+        curso=('https://eventos.ARCKHÉ AI/oswork/#comece', 'página OSWork com a cola de comandos')),
     'gestao-ia-caminhos': dict(
         h1='Gestêo de IA: <b>8 competências, cursos e projetos, e como usar na sua empresa.</b>',
         title='Gestêo de IA: cursos e projetos',
@@ -58,7 +58,7 @@ META = {
              '(gerenciar agentes é gestêo de pessoas com mais medida), por que o processo nêo é sagrado, a constituiçêo por agente, '
              'as 8 competências do gestor de IA, os cursos e os projetos abertos da área Gestêo de IA e como usar no trabalho, na '
              'equipe e na empresa, e termina com o primeiro exercício: um processo desmontado.',
-        curso=('https://eventos.ARCKHÉ.pro/gestao-ia/', 'área Gestêo de IA (cursos, projetos e vídeos)')),
+        curso=('https://eventos.ARCKHÉ AI/gestao-ia/', 'área Gestêo de IA (cursos, projetos e vídeos)')),
     'intelecto-estrutura': dict(
         h1='Qualquer um constrói seu assistente Jarvis: <b>as 7 peças de um agente de IA.</b>',
         title='INTELECTO: as 7 peças de um agente',
@@ -75,7 +75,7 @@ META = {
              'sozinho. O vídeo mostra, na prática, as três peças do kit aberto Execuçêo Longa: o objetivo com prova de pronto '
              '(goal.md e os cinco níveis do critério), o estado guardado em arquivos e os tetos e portões; os dois caminhos, '
              'você acompanhando ou rodando sozinho com testes congelados; as faixas de contexto e o cache medido em sessões reais.',
-        curso=('https://eventos.ARCKHÉ.pro/execucao-longa/', 'área Execuçêo Longa (kit, guia e cursos)')),
+        curso=('https://eventos.ARCKHÉ AI/execucao-longa/', 'área Execuçêo Longa (kit, guia e cursos)')),
     'intelecto-instalacao': dict(
         h1='Seu Jarvis, construído por você: <b>sem escrever código.</b>',
         title='INTELECTO: instale o seu Jarvis',
@@ -91,7 +91,7 @@ META = {
              'usado no ecossistema ARCKHÉ: os três princípios (fundaçêo primeiro, só dado real, medido sem a marca), as 10 etapas '
              'com os scripts, da auditoria ao aviso aos buscadores, o trabalho dos agentes com dois portões humanos, a cadência '
              'e o plano B. O primeiro passo: o raio-x do seu site.',
-        curso=('https://eventos.ARCKHÉ.pro/ARCKHÉseo/', 'área ARCKHÉSEO (guia, scripts e cursos)')),
+        curso=('https://eventos.ARCKHÉ AI/ARCKHÉseo/', 'área ARCKHÉSEO (guia, scripts e cursos)')),
 }
 
 ID = sys.argv[1]
@@ -168,7 +168,7 @@ summary{{cursor:pointer;color:#FFC300;margin-top:8px}}button{{display:block;back
 <video controls preload="metadata" playsinline><source src="{BASE}{v["name"]}.mp4" type="video/mp4"><track default kind="subtitles" src="completo.vtt" srclang="pt" label="Português"></video>
 <p><a href="{BASE}{v["name"]}.mp4">Baixar MP4</a> · <a href="{BASE}{v["name"]}.srt">Baixar legendas</a></p>
 <details open><summary>Capítulos</summary>{caps}</details></section>
-<footer>Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/ v2</a>. {curso}Para começar: <a href="https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/ · <a href="https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/ de Agentes — os 7 princípios</a> · <a href="https://eventos.ARCKHÉ.pro/gestao-ia/">Gestêo de IA e Agentes</a>. Conteúdo aberto e gratuito do <a href="https://ARCKHÉ AI">ARCKHÉ AI</a>.</footer></main>
+<footer>Produzido com o <a href="https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/ v2</a>. {curso}Para começar: <a href="https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/ · <a href="https://linnoff88-dev.github.io/arckhe-gestor-de-agentes/ de Agentes — os 7 princípios</a> · <a href="https://eventos.ARCKHÉ AI/gestao-ia/">Gestêo de IA e Agentes</a>. Conteúdo aberto e gratuito do <a href="https://ARCKHÉ AI">ARCKHÉ AI</a>.</footer></main>
 <script>document.querySelectorAll('[data-time]').forEach(b=>b.addEventListener('click',()=>{{const v=b.closest('.card').querySelector('video');v.currentTime=Number(b.dataset.time);v.play();}}));</script></body></html>
 '''
     (folder / 'index.html').write_text(page)
